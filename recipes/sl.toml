@@ -7,7 +7,7 @@ maintainer = "meowllluz"
 type = "pkg"
 
 [deps]
-build = ["gcc", "make", "ncurses"]
+build = ["gcc", "make", "ncurses-devel"]
 
 [clone]
 repo = "https://github.com/mtoyoda/sl"
