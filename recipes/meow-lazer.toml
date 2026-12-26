@@ -1,5 +1,5 @@
 # meow-lazer — meow!Lazer, Quickshell-шелл Meow Linux.
-# Ставит шелл в /usr/share/meow-lazer/quickshell и враппер /usr/bin/meow-lazer.
+# Репо = сам шелл (quickshell/ в корне). Ставит его в /usr/share/meow-lazer/quickshell и враппер /usr/bin/meow-lazer.
 # Враппер: qs -p /usr/share/meow-lazer/quickshell "$@"  ->  meow-lazer ipc call meow-lazer <cmd>
 # Настройки пользователя: ~/.config/meow-lazer/settings.json (создаются при первом запуске).
 # Опционально (шелл включает фичу, если бинарь есть): cava (визуализатор),
@@ -9,7 +9,7 @@
 version = "1.0.0"
 description = "meow-lazer (meow!Lazer) — шелл Meow Linux на Quickshell: бар, лаунчер, уведомления, настройки, OSD, локскрин, обои, виджеты"
 license = "GPL-2.0"
-homepage = "https://github.com/meowllluz/meow-dotfiles"
+homepage = "https://github.com/meowllluz/meow-lazer"
 maintainer = "meowllluz"
 type = "pkg"
 
@@ -17,12 +17,12 @@ type = "pkg"
 run = ["quickshell", "matugen", "python3", "pipewire", "NetworkManager", "bluez", "brightnessctl", "ddcutil"]
 
 [clone]
-repo = "https://github.com/meowllluz/meow-dotfiles"
+repo = "https://github.com/meowllluz/meow-lazer"
 ref = "main"
 
 [post]
 commands = [
   'mkdir -p "$DESTDIR/usr/share/meow-lazer"',
-  'cp -a "meow-lazer/quickshell" "$DESTDIR/usr/share/meow-lazer/"',
-  'install -Dm755 "meow-lazer/meow-lazer" "$DESTDIR/usr/bin/meow-lazer"',
+  'cp -a quickshell "$DESTDIR/usr/share/meow-lazer/"',
+  'install -Dm755 "meow-lazer" "$DESTDIR/usr/bin/meow-lazer"',
 ]
