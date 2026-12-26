@@ -1,0 +1,15 @@
+[pkg]
+version = "1.0"
+description = "обои Meow Linux: хозяйка с котом"
+license = "All rights reserved"
+homepage = "https://github.com/meowllluz/meta-base"
+maintainer = "meowllluz"
+type = "dots"
+
+[clone]
+repo = "https://github.com/meowllluz/meta-base"
+ref = "main"
+subdir = "walls"
+
+[post]
+commands = ['install -Dm644 wpmeow.png "$DESTDIR/usr/share/backgrounds/meow/wpmeow.png"']

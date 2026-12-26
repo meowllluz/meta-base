@@ -1,0 +1,20 @@
+[pkg]
+version = "5.02"
+description = "sl — паровоз, который проезжает по терминалу (когда вместо ls напечатал sl)"
+license = "MIT-like (Toyoda Masashi)"
+homepage = "https://github.com/mtoyoda/sl"
+maintainer = "meowllluz"
+type = "pkg"
+
+[deps]
+build = ["gcc", "make", "ncurses"]
+
+[clone]
+repo = "https://github.com/mtoyoda/sl"
+ref = "5.02"
+
+[build]
+commands = ["make"]
+
+[post]
+commands = ['install -Dm755 sl "$DESTDIR/usr/bin/sl"']
